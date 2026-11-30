@@ -1,0 +1,22 @@
+{
+  "crashes.csv": {
+    "rows": 71273,
+    "sha256": "5d7e370fcef0347d"
+  },
+  "persons.csv": {
+    "rows": 74384,
+    "sha256": "dd508d8f10e51e3b"
+  },
+  "aps.csv": {
+    "rows": 4556,
+    "sha256": "2b03ecda4896a50a"
+  },
+  "lpi.csv": {
+    "rows": 6810,
+    "sha256": "23f83daeae1445e9"
+  },
+  "barnes.csv": {
+    "rows": 742,
+    "sha256": "d4e16ff90dbc024e"
+  }
+}
